@@ -63,57 +63,60 @@ artifacts:
     method: unknown
     evidence: no authorship recorded
   json-schema/mediacaption-api-balance-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-bulk-transcript-accepted-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-bulk-transcript-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-cloud-transcription-accepted-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-cloud-transcription-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-job-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-transcript-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-transcript-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-transcription-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-upload-complete-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-upload-created-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-upload-operation-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-upload-part-url-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-upload-request-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-upload-status-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   json-schema/mediacaption-api-user-response-schema.json:
-    method: unknown
-    evidence: no authorship recorded
+    method: derived
+    evidence: declared in the artifact
   kin/checks-2026-10-23T222754.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/checks-2026-12-05T031613.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
+  kin/checks-2026-12-12T092833.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
   kin/score-2026-09-23T000603.yml:
@@ -179,6 +182,9 @@ artifacts:
   kin/score-2026-12-05T031613.yml:
     method: generated
     evidence: Kin Score snapshot written by score.rb
+  kin/score-2026-12-12T092833.yml:
+    method: generated
+    evidence: Kin Score snapshot written by score.rb
   lifecycle/mediacaption-api-lifecycle.yml:
     method: searched
     evidence: declared in the artifact
@@ -216,9 +222,27 @@ artifacts:
   openapi/mediacaption-api-webhooks-api-openapi.yml:
     method: unknown
     evidence: no authorship recorded
+  overlays/mediacaption-api-balance-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mediacaption-api-jobs-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   overlays/mediacaption-api-openapi-overlay.yaml:
     method: derived
     evidence: an API Evangelist overlay (title) over the provider's contract
+  overlays/mediacaption-api-transcriptions-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mediacaption-api-transcripts-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mediacaption-api-uploads-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
+  overlays/mediacaption-api-user-api-phrasing-overlay.yaml:
+    method: generated
+    evidence: declared in the artifact
   packages/mediacaption-api-packages.yml:
     method: unknown
     evidence: no authorship recorded
